@@ -1,7 +1,7 @@
 {
-    "versionCode":  246,
-    "versionName":  "4.22",
+    "versionCode":  247,
+    "versionName":  "4.23",
     "apk":  "ezsignage.apk",
-    "note":  "画面を消しても絵が消えないようにした",
-    "releasedAt":  "2026-09-07 00:18"
+    "note":  "小さい札で残る範囲の枠を出せるようにした",
+    "releasedAt":  "2026-09-08 11:25"
 }
