@@ -1,7 +1,7 @@
 {
-    "versionCode":  247,
-    "versionName":  "4.23",
+    "versionCode":  248,
+    "versionName":  "4.24",
     "apk":  "ezsignage.apk",
-    "note":  "小さい札で残る範囲の枠を出せるようにした",
-    "releasedAt":  "2026-09-08 11:25"
+    "note":  "TXT / MD を共有するとページに組み、文書として保管・一覧できるようにした（7.5型を仮に追加）",
+    "releasedAt":  "2026-12-06 15:45"
 }
